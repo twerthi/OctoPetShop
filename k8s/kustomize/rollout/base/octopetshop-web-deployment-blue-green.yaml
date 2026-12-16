@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: octopussamples/octopetshop-web
+          image: octopussamples/octopetshop-web:2026.12.14.179
           #image: octopetshop_octopetshop # use these when building locally
           #imagePullPolicy: Never
           ports:
