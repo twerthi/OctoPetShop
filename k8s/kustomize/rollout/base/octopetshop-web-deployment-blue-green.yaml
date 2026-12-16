@@ -29,8 +29,8 @@ spec:
               value: http://octopetshop-shoppingcart-cluster-ip-service:5012
   strategy:
     blueGreen: 
-      activeService: octopetshop-web-active
-      previewService: octopetshop-web-preview
+      activeService: octopetshop-web-cluster-ip-service-active
+      previewService: octopetshop-web-cluster-ip-service-preview
       autoPromotionEnabled: false
       scaleDownDelaySeconds: 30
     
