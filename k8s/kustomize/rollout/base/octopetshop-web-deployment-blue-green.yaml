@@ -31,6 +31,6 @@ spec:
     blueGreen: 
       activeService: octopetshop-web-cluster-ip-service-active
       previewService: octopetshop-web-cluster-ip-service-preview
-      autoPromotionEnabled: true
+      autoPromotionEnabled: false
       scaleDownDelaySeconds: 30
     
