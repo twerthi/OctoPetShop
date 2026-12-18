@@ -3,6 +3,9 @@ kind: Rollout
 metadata:
   name: octopetshop-web-deployment
 spec:
+  minReadySeconds: 30                 # a pod must stay Ready this long to count as available
+  progressDeadlineSeconds: 300
+  progressDeadlineAbort: true         # abort (not just mark Degraded) if a step can't complete
   replicas: 1
   selector:
     matchLabels:
